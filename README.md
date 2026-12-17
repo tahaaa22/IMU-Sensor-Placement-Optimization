@@ -1,6 +1,6 @@
-# IMU Sensor Placement Optimization - Python Implementation
+# IMU Sensor Placement Optimization (Python Implementation)
 
-This is a Python conversion of the original MATLAB codebase for IMU sensor placement optimization, originally developed by W. Niswander, W. Wang, and K. Kontson.
+This is a Python conversion of the MATLAB codebase for IMU sensor placement optimization, originally developed by W. Niswander, W. Wang, and K. Kontson.
 
 ## Overview
 
@@ -32,12 +32,11 @@ pip install -r requirements.txt
 
 ### Required Packages
 
-- `numpy>=1.21.0` - Numerical computing
-- `scipy>=1.7.0` - Scientific computing
-- `matplotlib>=3.5.0` - Plotting and visualization
-- `pandas>=1.3.0` - Data manipulation
-- `scikit-learn>=1.0.0` - Machine learning (for PCA)
-- `tkinter-tooltip>=2.0.0` - GUI tooltips
+- `numpy>=1.21.0`: Numerical computing
+- `scipy>=1.7.0`: Scientific computing and `.mat` file I/O
+- `matplotlib>=3.5.0`: Plotting and visualization
+- `pandas>=1.3.0`: Data manipulation
+- `scikit-learn>=1.0.0`: PCA for functional calibration
 
 ## Usage
 
@@ -177,3 +176,7 @@ Linear drift correction between flat foot instances during gait analysis.
 - `pandas` for data import and manipulation
 - `matplotlib` for plotting (equivalent to MATLAB plotting)
 - `scikit-learn` for PCA (equivalent to MATLAB's pca function)
+
+## License
+
+Released under the [MIT License](LICENSE).
